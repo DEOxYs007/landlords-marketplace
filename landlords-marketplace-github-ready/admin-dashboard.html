@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LandLords Admin | Dashboard</title>
+    <meta
+      name="description"
+      content="LandLords Admin dashboard UI for managing Gujarat land marketplace activity."
+    />
+    <link rel="stylesheet" href="admin.css" />
+  </head>
+  <body class="admin-dashboard-page">
+    <div class="dashboard-layout">
+      <aside class="sidebar" aria-label="Admin navigation">
+        <a class="admin-brand sidebar-brand" href="admin-dashboard.html">
+          <span class="admin-brand-mark">L</span>
+          <span>LandLords Admin</span>
+        </a>
+
+        <nav class="sidebar-nav">
+          <a class="active" href="#">Dashboard</a>
+          <a href="#">Pending Listings</a>
+          <a href="#">Approved Listings</a>
+          <a href="#">Users</a>
+          <a href="#">Reports</a>
+          <a href="#">Settings</a>
+          <a href="admin-login.html">Logout</a>
+        </nav>
+      </aside>
+
+      <main class="dashboard-main">
+        <header class="dashboard-topbar">
+          <div>
+            <p class="eyebrow">Gujarat operations</p>
+            <h1>Admin Dashboard</h1>
+            <p>Gujarat Land Marketplace Control Panel</p>
+          </div>
+        </header>
+
+        <section class="stats-grid" aria-label="Marketplace statistics">
+          <article class="stat-card">
+            <span>Pending Listings</span>
+            <strong>28</strong>
+          </article>
+          <article class="stat-card">
+            <span>Approved Listings</span>
+            <strong>146</strong>
+          </article>
+          <article class="stat-card">
+            <span>Total Users</span>
+            <strong>1,284</strong>
+          </article>
+          <article class="stat-card">
+            <span>Reports</span>
+            <strong>9</strong>
+          </article>
+        </section>
+
+        <section class="dashboard-card table-card" aria-labelledby="pending-title">
+          <div class="card-header">
+            <div>
+              <p class="eyebrow">Review queue</p>
+              <h2 id="pending-title">Pending Land Listings</h2>
+            </div>
+          </div>
+
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Owner</th>
+                  <th>Location</th>
+                  <th>Land Type</th>
+                  <th>Price</th>
+                  <th>Status</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Ramesh Patel</td>
+                  <td>Viramgam</td>
+                  <td>Agricultural Land</td>
+                  <td>₹18 Lakh</td>
+                  <td><span class="status-pill">Pending</span></td>
+                  <td>
+                    <div class="table-actions">
+                      <button type="button">View</button>
+                      <button type="button">Approve</button>
+                      <button type="button">Reject</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Kiran Chaudhary</td>
+                  <td>Sanand</td>
+                  <td>Farm Land</td>
+                  <td>₹32 Lakh</td>
+                  <td><span class="status-pill">Pending</span></td>
+                  <td>
+                    <div class="table-actions">
+                      <button type="button">View</button>
+                      <button type="button">Approve</button>
+                      <button type="button">Reject</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Jayesh Thakor</td>
+                  <td>Bavla</td>
+                  <td>Plot Land</td>
+                  <td>₹12 Lakh</td>
+                  <td><span class="status-pill">Pending</span></td>
+                  <td>
+                    <div class="table-actions">
+                      <button type="button">View</button>
+                      <button type="button">Approve</button>
+                      <button type="button">Reject</button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="dashboard-card reports-card" aria-labelledby="reports-title">
+          <div>
+            <p class="eyebrow">Recent Reports</p>
+            <h2 id="reports-title">Recent Reports</h2>
+          </div>
+          <div class="report-list">
+            <article>
+              <strong>Fake listing report</strong>
+              <span>Needs verification review</span>
+            </article>
+            <article>
+              <strong>Wrong contact number</strong>
+              <span>Owner contact check required</span>
+            </article>
+            <article>
+              <strong>Duplicate land post</strong>
+              <span>Possible repeated listing</span>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

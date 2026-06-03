@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LandLords | Login</title>
+    <meta
+      name="description"
+      content="Login to LandLords to search land, post land, and contact real owners in Gujarat."
+    />
+    <link rel="stylesheet" href="auth.css" />
+    <script src="auth.js" defer></script>
+  </head>
+  <body class="auth-page">
+    <header class="auth-top">
+      <a class="brand" href="index.html" aria-label="LandLords home">
+        <span class="brand-mark">L</span>
+        <span>LandLords</span>
+      </a>
+      <a class="back-home" href="index.html">Back to homepage</a>
+    </header>
+
+    <main class="auth-shell">
+      <section class="auth-story" aria-labelledby="login-story-title">
+        <div class="auth-story-content">
+          <p class="eyebrow">One Gujarat land account</p>
+          <h1 id="login-story-title">Welcome back</h1>
+          <p>
+            Login to search land, post land, and contact real owners in Gujarat.
+          </p>
+          <div class="auth-trust-grid" aria-label="LandLords trust points">
+            <span>One account</span>
+            <span>Real owner listings</span>
+            <span>Gujarat focused</span>
+            <span>No heavy broker commission</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="auth-card" aria-label="Login form">
+        <p class="eyebrow">OTP login</p>
+        <h2>Welcome back</h2>
+        <p>Enter your mobile number or email to receive a demo OTP.</p>
+
+        <form class="auth-form" data-auth-form>
+          <label for="login-contact">Mobile number or email</label>
+          <input
+            id="login-contact"
+            name="login-contact"
+            type="text"
+            placeholder="Mobile number or email"
+            autocomplete="username"
+          />
+
+          <button class="primary-button" type="button" data-show-otp>
+            Send OTP
+          </button>
+
+          <div class="otp-section" data-otp-section>
+            <label for="login-otp">6 digit OTP</label>
+            <input
+              id="login-otp"
+              name="login-otp"
+              type="text"
+              inputmode="numeric"
+              maxlength="6"
+              placeholder="Enter 6 digit OTP"
+              autocomplete="one-time-code"
+            />
+            <button
+              class="primary-button"
+              type="button"
+              data-verify-otp
+              data-success-message="Login successful demo. User dashboard will be connected later."
+            >
+              Verify OTP
+            </button>
+          </div>
+
+          <p class="demo-message" data-demo-message aria-live="polite"></p>
+        </form>
+
+        <p class="switch-text">
+          New to LandLords?
+          <a href="signup.html">Create free account</a>
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

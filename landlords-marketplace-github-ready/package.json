@@ -1,0 +1,14 @@
+{
+  "name": "landlords-marketplace",
+  "version": "1.0.0",
+  "description": "Frontend UI and QA portfolio project for LandLords, a Gujarat-focused land/property marketplace.",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "show-report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.45.0"
+  }
+}

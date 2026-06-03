@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LandLords Admin | Login</title>
+    <meta
+      name="description"
+      content="LandLords Admin panel for managing Gujarat land listings, users, reports, and verification."
+    />
+    <link rel="stylesheet" href="admin.css" />
+  </head>
+  <body class="admin-login-page">
+    <main class="login-shell">
+      <section class="login-brand-panel" aria-labelledby="admin-login-title">
+        <a class="back-link" href="index.html">Back to LandLords</a>
+        <div class="admin-brand">
+          <span class="admin-brand-mark">L</span>
+          <span>LandLords Admin</span>
+        </div>
+        <h1 id="admin-login-title">Secure staff access</h1>
+        <p>
+          Manage Gujarat land listings, users, reports, and verification.
+        </p>
+        <div class="security-note">Authorized staff only</div>
+      </section>
+
+      <section class="login-card" aria-label="Admin login form">
+        <p class="eyebrow">Control panel</p>
+        <h2>Login to Admin</h2>
+        <form>
+          <label for="admin-email">Admin email</label>
+          <input
+            id="admin-email"
+            name="admin-email"
+            type="email"
+            placeholder="admin@landlords.in"
+            autocomplete="email"
+          />
+
+          <label for="admin-passcode">Password or OTP code</label>
+          <input
+            id="admin-passcode"
+            name="admin-passcode"
+            type="password"
+            placeholder="Enter password or OTP code"
+            autocomplete="current-password"
+          />
+
+          <button type="button">Login to Admin</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
